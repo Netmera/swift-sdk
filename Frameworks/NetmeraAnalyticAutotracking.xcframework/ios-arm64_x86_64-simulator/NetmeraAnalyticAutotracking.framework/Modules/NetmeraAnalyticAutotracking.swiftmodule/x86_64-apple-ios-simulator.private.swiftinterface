@@ -12,6 +12,9 @@ import UIKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+extension UIKit.UIPickerView {
+  @objc @_Concurrency.MainActor @preconcurrency dynamic open func s_delegate(_ delegate: (any UIKit.UIPickerViewDelegate)?)
+}
 extension UIKit.UIScrollView {
   @objc @_Concurrency.MainActor @preconcurrency dynamic open func s_delegate(_ delegate: (any UIKit.UIScrollViewDelegate)?)
 }
@@ -20,7 +23,4 @@ public protocol NetmeraScreenTrackable : UIKit.UIViewController {
 }
 extension UIKit.UITextField {
   @objc @_Concurrency.MainActor @preconcurrency dynamic open func s_delegate(_ delegate: (any UIKit.UITextFieldDelegate)?)
-}
-extension UIKit.UIPickerView {
-  @objc @_Concurrency.MainActor @preconcurrency dynamic open func s_delegate(_ delegate: (any UIKit.UIPickerViewDelegate)?)
 }

@@ -18,11 +18,11 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		fEngYDDCJO4NsNmBZMX0C/YDOWg=
+		9W84Ufp3feeeBYJJJ2Q2iIQGJP8=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		wTPmOtm7N0RNTBkwmJSLsPnfN+E=
+		CdcmfZecjytILmrHGz2KxEJIzGY=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		lXrQWvPPyKMIL1f5iXt+yxWDwIo=
+		KSrcvwWd58GOI2AaYSAb1sGBV28=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		EJnkwu8Z1b92NoXXE0aKz0a0mhw=
+		VSUA6d/hC7HHXARcyoY4jgATNt4=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		fEngYDDCJO4NsNmBZMX0C/YDOWg=
+		9W84Ufp3feeeBYJJJ2Q2iIQGJP8=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		QXsuRxrq2PpoU8G3DXLt3t5jZ+g=
+		p96EQFRM3cmZX6Dv4SbFFM/By+Q=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		a7zCqTWCxrErOEqvK1tXWkNhagk=
+		V9Bkc9RpGUA4iWdqFcJilFgDiu0=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		oqIQL+1W5RiG6xbfYA/VuoU0oQ4=
+		tnywzlhPb257SlOHewEPKYzYMfA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,14 +81,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b0qnLTtFCm8gOIlRH94CnOhgYtHxa8T4gL12BRu/6cU=
+			jcOOmKh0+CzzsgGgF1yKNBzJqyaRMs/Gbs3Npcexx0U=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UXs09GpvFb7556l+eib7CIKP7F9HO+hDxbr1zl3Umuc=
+			ZGNHt/KBRIJAzQgddsdxjSOhAAVvV5GYsqFFPUT7hCQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
@@ -102,28 +102,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mi1ZHijpGU01r3ZtXPNqJV1xwI/239zjqb2RyDcMD1s=
+			Sa3qad4taZM5UqLYPzgCs6Zn+wuPr8Ma96vT2UeLyX0=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pHVw9b57Lu8Y9O4THYmf+mL9viavclyJV7szYGVgbgM=
+			+15seedx8zm4StfEFF6mHQILulYa59rvEqRpk9loezU=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b0qnLTtFCm8gOIlRH94CnOhgYtHxa8T4gL12BRu/6cU=
+			jcOOmKh0+CzzsgGgF1yKNBzJqyaRMs/Gbs3Npcexx0U=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aA+l2zHnOqNa6Uvf5k4rqd7npa6VRbR54JhTAvYJxpI=
+			5iYq8HtJKbDAtESo3B7vi1hW82cb/WRXUGA7hzu5EHg=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
@@ -137,14 +137,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mU2a6z6yWkrZAdHPqcZElK51CLHXqy6URY66CNByxsE=
+			+shZbKA8ndLMEqGakl7O+J+aTEE89DhKCJ1Jw0HdmKA=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s88o728QedTqhf4p3tCs+GpP7TYncPTfOJP+1mxaSfw=
+			HWxlZdVItbTpFpmyNo6o2upi0ImFpywEGQKVTWbh77U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

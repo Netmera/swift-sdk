@@ -14,11 +14,11 @@
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		QCM4nwCytFbkARGcZXUZ90MDJZU=
+		ODRjLo8cA/X8i78qYEYwdZfZABg=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		4NRStw5L25WMLeMbiswb865Qr1w=
+		9UQIu4qs8kyQJDdy1QTYBKzbE5g=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -26,19 +26,19 @@
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		4NRStw5L25WMLeMbiswb865Qr1w=
+		9UQIu4qs8kyQJDdy1QTYBKzbE5g=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+a0ALhLpg4kKBhxTTr8Z0vWBrss=
+		dp33ChEM76MFxWem/9BzHdJ6cLo=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		QCM4nwCytFbkARGcZXUZ90MDJZU=
+		ODRjLo8cA/X8i78qYEYwdZfZABg=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		01uOSb6pY9TLhF9bV4BkxOJO8cs=
+		3XdxJt0OLDBd6DBOEPrcmlCZz2s=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		01uOSb6pY9TLhF9bV4BkxOJO8cs=
+		3XdxJt0OLDBd6DBOEPrcmlCZz2s=
 		</data>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6TXs6+9pejUA8fEvMKSME96empA=
+		eXO2ZimgXZ/WRviDVlhQS4yZbe4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,14 +70,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DXsgVhJrs+z/d0Z5yqInl+3zcNYL7JIHwTcoNDbVnFY=
+			njxhAelsB2LCdrCIZIUXzZVJ8Q/M6Xtd4OpmIWHwpVY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GvZ14otYpE8AaDp13uhHIA5ZqD8w7k+N1MJdYo50RdU=
+			xK4+CrDCWy3Rwvn9xMmvyDisnJpiVmgFkt/NHZhmqkI=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -91,28 +91,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GvZ14otYpE8AaDp13uhHIA5ZqD8w7k+N1MJdYo50RdU=
+			xK4+CrDCWy3Rwvn9xMmvyDisnJpiVmgFkt/NHZhmqkI=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZTYDM1nP3WrMj1tD8m8N5LiuVg8q6mCv8DykZ9HWMHM=
+			Hgi6NuQ8Wjs5PU7+4C9Vg63uenhHLsnSO3vERUXWbE8=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DXsgVhJrs+z/d0Z5yqInl+3zcNYL7JIHwTcoNDbVnFY=
+			njxhAelsB2LCdrCIZIUXzZVJ8Q/M6Xtd4OpmIWHwpVY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ol63R1UD5K1wnfBM5IFJWI8sFSCXyxgXPP31p9dkE4I=
+			RokSN+NlD8J2akVpyApPM/gxNCrapbsK6JUWUCihQ50=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -126,14 +126,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ol63R1UD5K1wnfBM5IFJWI8sFSCXyxgXPP31p9dkE4I=
+			RokSN+NlD8J2akVpyApPM/gxNCrapbsK6JUWUCihQ50=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalyticAutotracking.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Scn6uKO17UTh3IgouB0e0znXJLrTVdo2+NwKfZs8sp8=
+			7pqkL3NazmPwhsBvvihhniDfPf9WxKY3NuKmOL75VYo=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

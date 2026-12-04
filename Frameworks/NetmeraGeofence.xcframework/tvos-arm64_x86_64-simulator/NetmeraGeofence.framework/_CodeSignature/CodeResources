@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		jG/w3H3JQic3waZ0bE3TfzWEHAQ=
+		+pKD+X6jz9br9JqvrEoVO04zVBw=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		Rw2dr0uo39q7t2sq3QRtFJGDGRg=
+		FS7/mQjStv6CumB6NZsdLS2nY+k=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		jG/w3H3JQic3waZ0bE3TfzWEHAQ=
+		+pKD+X6jz9br9JqvrEoVO04zVBw=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		rszQjyKVXFIM0z2Ql8/kOAPTCpE=
+		FnQxljKM7f6ML3NX7j/oMhNb/WA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			14B0GlNVGuyR7hePQRsXUScetKAS6uQZlsf+NAYEIcs=
+			fwoPTJ7yKvW3ftmxaYW2Gz+UhwnRa94riQCTL+XLFVM=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Cf4icyj8gdDn4apjMy0kOI++P5xnpXANWSyzK8GV6Y=
+			6Y7idXrpQuSnUU0UZ2lKB09ludddihDDTA4pN68YJoQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			14B0GlNVGuyR7hePQRsXUScetKAS6uQZlsf+NAYEIcs=
+			fwoPTJ7yKvW3ftmxaYW2Gz+UhwnRa94riQCTL+XLFVM=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uKcsEtnqvIR2/bnWTBaBp3mEctBdaVlP8kT37VUcoog=
+			OecrXjZyABAgFblcv4FCtel4s92RuYbFBsD0lXkHEKM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

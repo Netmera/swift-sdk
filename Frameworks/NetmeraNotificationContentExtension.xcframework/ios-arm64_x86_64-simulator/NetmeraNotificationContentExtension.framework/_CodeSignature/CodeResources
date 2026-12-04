@@ -18,11 +18,11 @@
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		OSOUsNWLvwwJOAfJMqTPy7MRRYU=
+		fQpAKMeeaUfozZMwxzyMIa1n+gg=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KDXRNXQCzkKaHXwtRL/tB/VRN2U=
+		dZ1Lr3lbByF6TcaZD3WL7UkIjBY=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KDXRNXQCzkKaHXwtRL/tB/VRN2U=
+		dZ1Lr3lbByF6TcaZD3WL7UkIjBY=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ddY7NrunpNjnqxsYHcdPDe+P8/E=
+		IsVufH2UYfCdDEgiw4EkR1MRDtE=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		OSOUsNWLvwwJOAfJMqTPy7MRRYU=
+		fQpAKMeeaUfozZMwxzyMIa1n+gg=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		5P7o4zmeRn5fPtt4gvtPZm7pBtQ=
+		XXjt+mR9WDINOSGQJ7IxUdStbOA=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		5P7o4zmeRn5fPtt4gvtPZm7pBtQ=
+		XXjt+mR9WDINOSGQJ7IxUdStbOA=
 		</data>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		8StJ2vR/+tPJheqcLYmlN3xg1B0=
+		F/4GeMtdwtbgglPpMm3brU7p/Ow=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,14 +81,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jkFEnq0hqozWUGld3UGNiaLrIa6iVeqC7SReKC6OuH4=
+			A1oc9liFyaqg7sGkpEnVtc321AZcB4uzEFtLOJlQznY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aIhDd+yULY248XOpMnvMbjKedp9XFFkSOpoj+UTepZM=
+			G8zYk819+wW3LTFgOBnAh2UWXEg5ox++Kcx62/kxrNc=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -102,28 +102,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aIhDd+yULY248XOpMnvMbjKedp9XFFkSOpoj+UTepZM=
+			G8zYk819+wW3LTFgOBnAh2UWXEg5ox++Kcx62/kxrNc=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hT8wqWRm7rSTsXXj2i8wLgAIllWSklYUOh7kj8EPEnc=
+			aN8IUeC72I3Vq8QZGNYhMAyMvRcnmuILljXLrLFaOCU=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jkFEnq0hqozWUGld3UGNiaLrIa6iVeqC7SReKC6OuH4=
+			A1oc9liFyaqg7sGkpEnVtc321AZcB4uzEFtLOJlQznY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lVgs0UyM8smxXmogGQ9zdF01/l97Y3Ns8ly+2fKBQHs=
+			3ud1mqkdvQeput4skeEvXYuqMFZTXeb6uNOJMLPVsCQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -137,14 +137,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lVgs0UyM8smxXmogGQ9zdF01/l97Y3Ns8ly+2fKBQHs=
+			3ud1mqkdvQeput4skeEvXYuqMFZTXeb6uNOJMLPVsCQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationContentExtension.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vvCqYEGizgRxIkzkqRsSZIbS+DBggzXipFo+x6UI6Ug=
+			X8HIb/Mr+akegd6Zu+9unpaNzwMED4A7lfG08Q3q4q4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

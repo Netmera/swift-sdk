@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		slAbb167X5OqwoD60BqXzKI38L8=
+		1DgWWZ9BWD0xnzxeb+LgHCthE9w=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		vBoJXjsaLpqQxiwWJQFzKPQzdzI=
+		oV7i1VjENQeFpcL8FiWc8ceXVc4=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		slAbb167X5OqwoD60BqXzKI38L8=
+		1DgWWZ9BWD0xnzxeb+LgHCthE9w=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -54,11 +54,15 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		vPCUsw+XIMH8vaBAvoEmG/eG+hc=
+		r/as0tD7XwUxxK+AimiTycTMQJ0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		336tVq8km9pvn1I36PAKuXdCrsY=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		zS6tZva/chUUvWg39PcZYJXn5hQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -81,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kuPK+esm5j7guIf/6Q+M7WwAmjE789cR4xM2cjdvBNY=
+			FehycjSAEW5rVOea7EBZ7eKRnhD03eg5l1Wnaj9y+ds=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -109,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hqxj7T3nZfGY6NN11EnLCvGBO/0eDhxd+NNlt58HAgY=
+			4TW1p5ExGUH/SxPQwz41NK7lOpSq6BSFZxiSXNKup6c=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kuPK+esm5j7guIf/6Q+M7WwAmjE789cR4xM2cjdvBNY=
+			FehycjSAEW5rVOea7EBZ7eKRnhD03eg5l1Wnaj9y+ds=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -144,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fkxg9m5Naj64rmFLnbAgvRjkgzaIS0NmOxIqmz4kSoY=
+			RUib9gOMqF1/g+XID1NO6gQe1LoXdQf4f8PJMbnMm8A=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -152,6 +156,13 @@
 			<key>hash2</key>
 			<data>
 			+gmcDSk9C0PMODc7NnuoTLO+tg2VdCnYBM074gza1+Y=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gJQgTOyb4q8Kp9rjYkqR9jbhyOacZEQmNxw8LlZ370g=
 			</data>
 		</dict>
 	</dict>

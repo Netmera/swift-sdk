@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		dXVznwtTxTYLUijXwXhwn6iIAuA=
+		g3U9HBysWy1dSVvdNsK/mNF2g3I=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3hKlPkHooipjtq88/R3fsCmPHoM=
+		wxp4tk8uP0jBxUGx7kvhSCeypwo=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		dXVznwtTxTYLUijXwXhwn6iIAuA=
+		g3U9HBysWy1dSVvdNsK/mNF2g3I=
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,11 +54,15 @@
 		</data>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yLnQbXfhK2THFqYocpcgAfZTsQc=
+		cGjtJgh8Xhy/5BEuMqjzfApZFvU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		336tVq8km9pvn1I36PAKuXdCrsY=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		zS6tZva/chUUvWg39PcZYJXn5hQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -81,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lo2DlN1Et6Hx9GpQ5KlLML7/tnd+fhpzemgT9FhdmQM=
+			eso2K5kKV4Py9NmnEPj3Jkv4CjPWywZu/mkCTnX8ces=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BXgHFx3rHgyAQHSp2PR7pQeR/AW+JsjMlJlctrGFihU=
+			YMDGAFVKkXOQ6+j3wm1j5qd7uDeeg6hdS2/+CeXKijY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lo2DlN1Et6Hx9GpQ5KlLML7/tnd+fhpzemgT9FhdmQM=
+			eso2K5kKV4Py9NmnEPj3Jkv4CjPWywZu/mkCTnX8ces=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAdvertisingId.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2uAKSaeFKrckD1YIW66VRZrOiLeJQVJL/+B6+btVnTk=
+			VCrsRRkj0M10amRz1bBmgeP6ArPZZAYvw4aMScI80G8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -152,6 +156,13 @@
 			<key>hash2</key>
 			<data>
 			+gmcDSk9C0PMODc7NnuoTLO+tg2VdCnYBM074gza1+Y=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gJQgTOyb4q8Kp9rjYkqR9jbhyOacZEQmNxw8LlZ370g=
 			</data>
 		</dict>
 	</dict>
