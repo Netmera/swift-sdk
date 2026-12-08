@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		lNT4/p56gcDMZckagWSqEuhnrHo=
+		nA6jPRwE4ht+QWGBTrOikx4Zucg=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vxfm9xXgePlBOmGV2Zua/b74wxw=
+		4Fgf0dwMkhpRohSxMUcURwMtUec=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		lNT4/p56gcDMZckagWSqEuhnrHo=
+		nA6jPRwE4ht+QWGBTrOikx4Zucg=
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		adAWCh2tT4+FCI2wL9ImXJftpkU=
+		g8dIv+8dyxRuDykfJTyM6eikxaE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			79f3Z81clXOdRU8DDtmaklTkBQTx834zrx+B4WUCp+E=
+			aeIFTNSLOz8VYCp0u1KNcTJ2nw4hOzrUsahoRc2hTbo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Hue+ONNeePSCbMnzgMRByJ1oOZ9L9tf2AWSjtErwQlY=
+			MMNu4oTlD3eygHjEVkO79DxhROK9gGAtP0f8VkxnasA=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			79f3Z81clXOdRU8DDtmaklTkBQTx834zrx+B4WUCp+E=
+			aeIFTNSLOz8VYCp0u1KNcTJ2nw4hOzrUsahoRc2hTbo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraGeofence.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ph8VXLMumVX+8twbO/RMukggxi0IuTneQiEVcgWQMmQ=
+			CfQVX7VnkqK2KobSnpeH7LDlgRJJbazs4KuNQWFrHUY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

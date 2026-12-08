@@ -18,11 +18,11 @@
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		gYRFbsR+aDgkWrCxVLwUyguWyWY=
+		fgcm9QcADhT1zbOC5eDTFAP/xk0=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		96FZ89IVWGNacK/ssiGblHC2bT0=
+		M2g+VA0FaqjvssLwtH/j7yBVS00=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		96FZ89IVWGNacK/ssiGblHC2bT0=
+		M2g+VA0FaqjvssLwtH/j7yBVS00=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		cnjLrJ2fB0WZ3jN9OTKmK/iDD9g=
+		oTQrioKHcZXWWlECU+MxORYwdJE=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		gYRFbsR+aDgkWrCxVLwUyguWyWY=
+		fgcm9QcADhT1zbOC5eDTFAP/xk0=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		9Qr1uHUF3E4fFXHN7YJGAnRuYfI=
+		PLXVADcmPJxVwkYvTMGUnAu7zos=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		9Qr1uHUF3E4fFXHN7YJGAnRuYfI=
+		PLXVADcmPJxVwkYvTMGUnAu7zos=
 		</data>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		DBSoIJZj8SFR6lDn1v0ICeleQrE=
+		tVdFext8rMNG7tgttEqbym3mD1w=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,14 +81,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h8xQVBa/qL7sIWjGcpMC3j6Uyl9HHr7JLZfuWWrAvkE=
+			sxumz2JqEOAnvfBd09Wywz2H7o0RPW0ohNRx6JLIcLg=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y/+u9nqu/B9MN6SNjP5OUEIQFiEv3wyWHU0nCWw77GM=
+			qTj2nYu0inqg3KO5D5A/1VXvbfYN0zRR+JUVAKzQCxo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -102,28 +102,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y/+u9nqu/B9MN6SNjP5OUEIQFiEv3wyWHU0nCWw77GM=
+			qTj2nYu0inqg3KO5D5A/1VXvbfYN0zRR+JUVAKzQCxo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rAmUbfTJYkvsYLMyGQUnl2EYWaxSaevAlniesYsRPwU=
+			b1A9SvgAbeTsiOsl1mdTQlx3rtmtE1bTLtQ0Os+rE2U=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h8xQVBa/qL7sIWjGcpMC3j6Uyl9HHr7JLZfuWWrAvkE=
+			sxumz2JqEOAnvfBd09Wywz2H7o0RPW0ohNRx6JLIcLg=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ii6tTVpRAW52cG9QVYs5IMmm69UK+Ts9lSvTsNUyAi4=
+			/eG2Y9GUDVQqWTKV8Qykd7uviB1AzyLLzvMh3z33fUQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -137,14 +137,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ii6tTVpRAW52cG9QVYs5IMmm69UK+Ts9lSvTsNUyAi4=
+			/eG2Y9GUDVQqWTKV8Qykd7uviB1AzyLLzvMh3z33fUQ=
 			</data>
 		</dict>
 		<key>Modules/NetmeraLocation.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OneeVJvzSFuFFMD/qGY4n4/9q+DCu/iPm13q1vcWebE=
+			0pTVa8Y06nRkwxoRIF1tLoW6RtM7YsfC2ZYLD1gRfk0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

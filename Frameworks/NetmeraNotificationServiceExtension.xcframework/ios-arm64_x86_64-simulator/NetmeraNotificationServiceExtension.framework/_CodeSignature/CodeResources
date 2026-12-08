@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		mui7OFPKILd/CGny3CrgHd8RXHQ=
+		+VzoXMgyD0y5PmtF4iejvytOuhA=
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ycdLHYIP9mxu5wyuoFjb5xmXkPg=
+		Sgl/jBX+M14+ueRJVcVp0O8DnRI=
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		mui7OFPKILd/CGny3CrgHd8RXHQ=
+		+VzoXMgyD0y5PmtF4iejvytOuhA=
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		96Wn7As2+DvuhKO0DRSey3kC0aY=
+		6V4ovW3ABGuaVzcghZ3xoWajugM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			m2QhiD68PwFcRjvy2wlrxq+7AXPP+XTTdEOoo8n+zBA=
+			i5qOW4Yc5SlluaUHrrvt5OdjMzTZgo66r5e9zNRF9mo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sG7JsUjjY2wMGG2Y6xsEKCkcXejnY7WzpsORKRvRpks=
+			2WghyC00Bq5wU0xzG94syckP3No+ycg8HGAcbf04Prw=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m2QhiD68PwFcRjvy2wlrxq+7AXPP+XTTdEOoo8n+zBA=
+			i5qOW4Yc5SlluaUHrrvt5OdjMzTZgo66r5e9zNRF9mo=
 			</data>
 		</dict>
 		<key>Modules/NetmeraNotificationServiceExtension.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EvruxEsgAPHTJp0XBKXIvEqFkHxALU08VasyWD+afKA=
+			gnLSO+1W1FQAuCpc2o755Sm+Bj5UN44ATSxN4KIqDVQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

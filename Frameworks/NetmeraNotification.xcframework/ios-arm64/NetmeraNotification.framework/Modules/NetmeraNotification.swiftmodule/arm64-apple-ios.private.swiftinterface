@@ -7,7 +7,7 @@ import Foundation
 @_exported import NetmeraAnalytic
 import NetmeraCore
 @_exported import NetmeraNotification
-@_exported import NetmeraNotificationCore
+@_exported @_spi(NetmeraInternal) import NetmeraNotificationCore
 import NetmeraSwinject
 import StoreKit
 import Swift
@@ -17,80 +17,10 @@ import WebKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
-extension NetmeraNotification.NetmeraUserCategoryPreference {
-  public enum Channel : Swift.String, Swift.Codable, Swift.CaseIterable, Swift.CustomStringConvertible {
-    case mobile
-    case sms
-    case email
-    case whatsApp
-    case inApp
-    case web
-    public var description: Swift.String {
-      get
-    }
-    public init?(rawValue: Swift.String)
-    public typealias AllCases = [NetmeraNotification.NetmeraUserCategoryPreference.Channel]
-    public typealias RawValue = Swift.String
-    nonisolated public static var allCases: [NetmeraNotification.NetmeraUserCategoryPreference.Channel] {
-      get
-    }
-    public var rawValue: Swift.String {
-      get
-    }
-  }
-}
-public enum NetmeraActionSource : Swift.Equatable {
-  case interactiveButton
-  case carouselItem
-  public static func == (a: NetmeraNotification.NetmeraActionSource, b: NetmeraNotification.NetmeraActionSource) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
-    get
-  }
-}
-public protocol NetmeraPushLifecycleDelegate : AnyObject {
-  func didRegisterDeviceToken(_ deviceToken: Swift.String)
-  func didReceive(_ push: NetmeraNotificationCore.NetmeraBasePush)
-  func didOpen(_ push: NetmeraNotificationCore.NetmeraBasePush)
-  func didTakeAction(_ action: NetmeraNotificationCore.NetmeraBaseAction?, from source: NetmeraNotification.NetmeraActionSource, for push: NetmeraNotificationCore.NetmeraBasePush)
-  func didClickActionButton(_ identifier: Swift.String, for push: NetmeraNotificationCore.NetmeraBasePush)
-  func didClickCarouselItem(_ identifier: Swift.String?, for push: NetmeraNotificationCore.NetmeraBasePush)
-}
-extension NetmeraNotification.NetmeraPushLifecycleDelegate {
-  public func didRegisterDeviceToken(_: Swift.String)
-  public func didReceive(_: NetmeraNotificationCore.NetmeraBasePush)
-  public func didOpen(_: NetmeraNotificationCore.NetmeraBasePush)
-  public func didTakeAction(_ action: NetmeraNotificationCore.NetmeraBaseAction?, from source: NetmeraNotification.NetmeraActionSource, for push: NetmeraNotificationCore.NetmeraBasePush)
-  public func didClickActionButton(_: Swift.String, for _: NetmeraNotificationCore.NetmeraBasePush)
-  public func didClickCarouselItem(_: Swift.String?, for _: NetmeraNotificationCore.NetmeraBasePush)
-}
-@_hasMissingDesignatedInitializers public class NetmeraNotificationSettingsEvent : NetmeraCore.NetmeraEvent {
-  override open class var key: Swift.String {
-    get
-  }
-  required public init(from decoder: any Swift.Decoder) throws
-  override public func encode(to encoder: any Swift.Encoder) throws
-  public static func == (lhs: NetmeraNotification.NetmeraNotificationSettingsEvent, rhs: NetmeraNotification.NetmeraNotificationSettingsEvent) -> Swift.Bool
-  @objc deinit
-}
 extension UserNotifications.UNUserNotificationCenter {
   public static func swizzle()
 }
-public enum UserCategoryPreferenceError : Swift.Error, Swift.CustomStringConvertible {
-  case requestError(description: Swift.String)
-  case notOperating
-  public var description: Swift.String {
-    get
-  }
-}
-public struct NetmeraUserCategoryPreference : Swift.Codable {
-  public let categoryId: Swift.Int?
-  public let categoryEnabled: Swift.Bool?
-  public let categoryName: Swift.String?
-  public let channelPreferences: [NetmeraNotification.NetmeraUserCategoryPreference.ChannelPreference]?
-  public func encode(to encoder: any Swift.Encoder) throws
-  public init(from decoder: any Swift.Decoder) throws
-}
+public typealias NetmeraNotificationAuthorizationOptions = UserNotifications.UNAuthorizationOptions
 public enum PushDelegateDecision {
   case sdkHandles
   case appHandles
@@ -128,35 +58,6 @@ extension NetmeraNotification.NetmeraPushDelegate {
   public func shouldHandleOpenURL(_: Foundation.URL, for _: NetmeraNotificationCore.NetmeraBasePush) -> Swift.Bool
   public func handleOpenURL(_: Foundation.URL, for _: NetmeraNotificationCore.NetmeraBasePush)
 }
-@_hasMissingDesignatedInitializers open class NetmeraWebViewActionEvent : NetmeraCore.NetmeraEvent {
-  override open class var key: Swift.String {
-    get
-  }
-  required public init(from decoder: any Swift.Decoder) throws
-  override public func encode(to encoder: any Swift.Encoder) throws
-  public static func == (lhs: NetmeraNotification.NetmeraWebViewActionEvent, rhs: NetmeraNotification.NetmeraWebViewActionEvent) -> Swift.Bool
-  @objc deinit
-}
-extension NetmeraNotification.NetmeraUserCategoryPreference {
-  public struct ChannelPreference : Swift.Codable {
-    public let channel: NetmeraNotification.NetmeraUserCategoryPreference.Channel?
-    public let isEnabled: Swift.Bool?
-    public init(from decoder: any Swift.Decoder) throws
-    public func encode(to encoder: any Swift.Encoder) throws
-  }
-}
-public enum NetmeraPushPermissionType {
-  case notDetermined
-  case blocked
-  case denied
-  case granted
-  public static func == (a: NetmeraNotification.NetmeraPushPermissionType, b: NetmeraNotification.NetmeraPushPermissionType) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
-    get
-  }
-}
-public typealias NetmeraNotificationAuthorizationOptions = UserNotifications.UNAuthorizationOptions
 extension NetmeraCore.Netmera {
   public static var recentPushObject: NetmeraNotificationCore.NetmeraBasePush? {
     get
@@ -188,6 +89,55 @@ extension NetmeraCore.Netmera {
   public static func getUserCategoryPreferenceList(categoryIds: [Swift.Int]? = nil, channels: [NetmeraNotification.NetmeraUserCategoryPreference.Channel]? = nil, callback: @escaping (Swift.Result<[NetmeraNotification.NetmeraUserCategoryPreference], NetmeraNotification.UserCategoryPreferenceError>) -> Swift.Void)
   public static func setUserCategoryPreference(categoryId: Swift.Int, categoryEnabled: Swift.Bool, channel: NetmeraNotification.NetmeraUserCategoryPreference.Channel? = nil, callback: @escaping (Swift.Result<Swift.Bool, NetmeraNotification.UserCategoryPreferenceError>) -> Swift.Void)
 }
+extension NetmeraNotification.NetmeraUserCategoryPreference {
+  public enum Channel : Swift.String, Swift.Codable, Swift.CaseIterable, Swift.CustomStringConvertible {
+    case mobile
+    case sms
+    case email
+    case whatsApp
+    case inApp
+    case web
+    public var description: Swift.String {
+      get
+    }
+    public init?(rawValue: Swift.String)
+    public typealias AllCases = [NetmeraNotification.NetmeraUserCategoryPreference.Channel]
+    public typealias RawValue = Swift.String
+    nonisolated public static var allCases: [NetmeraNotification.NetmeraUserCategoryPreference.Channel] {
+      get
+    }
+    public var rawValue: Swift.String {
+      get
+    }
+  }
+}
+@_hasMissingDesignatedInitializers public class NetmeraNotificationSettingsEvent : NetmeraCore.NetmeraEvent {
+  override open class var key: Swift.String {
+    get
+  }
+  required public init(from decoder: any Swift.Decoder) throws
+  override public func encode(to encoder: any Swift.Encoder) throws
+  public static func == (lhs: NetmeraNotification.NetmeraNotificationSettingsEvent, rhs: NetmeraNotification.NetmeraNotificationSettingsEvent) -> Swift.Bool
+  @objc deinit
+}
+public enum NetmeraPushPermissionType {
+  case notDetermined
+  case blocked
+  case denied
+  case granted
+  public static func == (a: NetmeraNotification.NetmeraPushPermissionType, b: NetmeraNotification.NetmeraPushPermissionType) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum UserCategoryPreferenceError : Swift.Error, Swift.CustomStringConvertible {
+  case requestError(description: Swift.String)
+  case notOperating
+  public var description: Swift.String {
+    get
+  }
+}
 public protocol NetmeraInAppContentDelegate : AnyObject {
   func didShowContent(_ content: NetmeraNotification.NetmeraInApp.Content)
   func didDismissContent(_ content: NetmeraNotification.NetmeraInApp.Content)
@@ -199,11 +149,61 @@ public enum NetmeraInApp {
     case banner(banner: NetmeraNotificationCore.NetmeraBannerPush)
   }
 }
+public struct NetmeraUserCategoryPreference : Swift.Codable {
+  public let categoryId: Swift.Int?
+  public let categoryEnabled: Swift.Bool?
+  public let categoryName: Swift.String?
+  public let channelPreferences: [NetmeraNotification.NetmeraUserCategoryPreference.ChannelPreference]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public enum NetmeraActionSource : Swift.Equatable {
+  case interactiveButton
+  case carouselItem
+  public static func == (a: NetmeraNotification.NetmeraActionSource, b: NetmeraNotification.NetmeraActionSource) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public protocol NetmeraPushLifecycleDelegate : AnyObject {
+  func didRegisterDeviceToken(_ deviceToken: Swift.String)
+  func didReceive(_ push: NetmeraNotificationCore.NetmeraBasePush)
+  func didOpen(_ push: NetmeraNotificationCore.NetmeraBasePush)
+  func didTakeAction(_ action: NetmeraNotificationCore.NetmeraBaseAction?, from source: NetmeraNotification.NetmeraActionSource, for push: NetmeraNotificationCore.NetmeraBasePush)
+  func didClickActionButton(_ identifier: Swift.String, for push: NetmeraNotificationCore.NetmeraBasePush)
+  func didClickCarouselItem(_ identifier: Swift.String?, for push: NetmeraNotificationCore.NetmeraBasePush)
+}
+extension NetmeraNotification.NetmeraPushLifecycleDelegate {
+  public func didRegisterDeviceToken(_: Swift.String)
+  public func didReceive(_: NetmeraNotificationCore.NetmeraBasePush)
+  public func didOpen(_: NetmeraNotificationCore.NetmeraBasePush)
+  public func didTakeAction(_ action: NetmeraNotificationCore.NetmeraBaseAction?, from source: NetmeraNotification.NetmeraActionSource, for push: NetmeraNotificationCore.NetmeraBasePush)
+  public func didClickActionButton(_: Swift.String, for _: NetmeraNotificationCore.NetmeraBasePush)
+  public func didClickCarouselItem(_: Swift.String?, for _: NetmeraNotificationCore.NetmeraBasePush)
+}
+@_hasMissingDesignatedInitializers open class NetmeraWebViewActionEvent : NetmeraCore.NetmeraEvent {
+  override open class var key: Swift.String {
+    get
+  }
+  required public init(from decoder: any Swift.Decoder) throws
+  override public func encode(to encoder: any Swift.Encoder) throws
+  public static func == (lhs: NetmeraNotification.NetmeraWebViewActionEvent, rhs: NetmeraNotification.NetmeraWebViewActionEvent) -> Swift.Bool
+  @objc deinit
+}
+extension NetmeraNotification.NetmeraUserCategoryPreference {
+  public struct ChannelPreference : Swift.Codable {
+    public let channel: NetmeraNotification.NetmeraUserCategoryPreference.Channel?
+    public let isEnabled: Swift.Bool?
+    public init(from decoder: any Swift.Decoder) throws
+    public func encode(to encoder: any Swift.Encoder) throws
+  }
+}
+extension NetmeraNotification.PushDelegateDecision : Swift.Equatable {}
+extension NetmeraNotification.PushDelegateDecision : Swift.Hashable {}
 extension NetmeraNotification.NetmeraUserCategoryPreference.Channel : Swift.Equatable {}
 extension NetmeraNotification.NetmeraUserCategoryPreference.Channel : Swift.Hashable {}
 extension NetmeraNotification.NetmeraUserCategoryPreference.Channel : Swift.RawRepresentable {}
-extension NetmeraNotification.NetmeraActionSource : Swift.Hashable {}
-extension NetmeraNotification.PushDelegateDecision : Swift.Equatable {}
-extension NetmeraNotification.PushDelegateDecision : Swift.Hashable {}
 extension NetmeraNotification.NetmeraPushPermissionType : Swift.Equatable {}
 extension NetmeraNotification.NetmeraPushPermissionType : Swift.Hashable {}
+extension NetmeraNotification.NetmeraActionSource : Swift.Hashable {}

@@ -18,11 +18,11 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		cRJWCksK0Af3zyLB97GA6u93rqY=
+		fnQQ98y+ntDfvX4WGZAOuAL4J+Y=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		+5RV6BsuOmUfZ6gmUwXIidVPhY0=
+		sEBdaiVnDeyIUaUmw5wq2e8zbbA=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,19 +30,19 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Pt4RYKlwhX2xvze2braDoyQSp3Q=
+		oTZIv7/HJ3ib2f9hORhBnuq19h0=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tDqdUDd1T3EBwZnZ7LM0iDlW1i4=
+		JuJ0EA3M6gnxPxanOHEsy0dyWcg=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		cRJWCksK0Af3zyLB97GA6u93rqY=
+		fnQQ98y+ntDfvX4WGZAOuAL4J+Y=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bVdRlHQ81aALVEj3oVoCoxileVM=
+		NUeLuWL1p6NAltsOws8tiokAK8o=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -50,11 +50,11 @@
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ikl3CkmUbSc+2BehUUpHJgKpkCI=
+		Z6td0LI55fdzq0UEzVQPmEx/RiA=
 		</data>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		qNrbdmDTUJp+6MWLZGky4k7Vlls=
+		Yaa37LCYERtGqUkigIAbGodNo04=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,14 +81,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WBQGEyrB7494xjBsmO/MppgY0pTLqcmrQU23gz/t9JA=
+			vmkjlR4CsjkpPAMHa7Rokbiqx5+b6j6FBRoXrzWCsmA=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n7qZaqdhVU1da9M7LddFU+YYl+gtIMAKALGTGPPX2q4=
+			m/UjcPJUeiUHUdEUMk7/+0J4V0YSn6LUtH19XCQPghM=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -102,28 +102,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ww8PO0p9WBD/lZBlvLp+05yhd0J4aHxkOWUMUe9qJ0U=
+			B5+bXWa6ZDTird9m2P0pKPcYGWHNLjbUGFqjG18uTvM=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3DLaJHW7jCAtYXAkSgYzcyOxmvE/nBCMTGuJRe0fy7I=
+			w0ofnLMjTXbHJ8LOoGxDSrmGN5rBpx2tpmAa8wDSRXs=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WBQGEyrB7494xjBsmO/MppgY0pTLqcmrQU23gz/t9JA=
+			vmkjlR4CsjkpPAMHa7Rokbiqx5+b6j6FBRoXrzWCsmA=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			agLgt3eY1CD9mDEReac3EAhpiDKhVYNzd3LWy0+vZF4=
+			DMYBYZy74ZMmNKFNy8ewqlNRTWCwdNRLMwqhn3ubcMM=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -137,14 +137,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rDDW/6d08CEGiWnoiia1cBtjsKnAec20w+wnUy+w1jI=
+			/0CyowRj4PDMrUemN5gLXwPHwLJJMe/lpAaSlDFSbCY=
 			</data>
 		</dict>
 		<key>Modules/NetmeraAnalytic.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r+jvdgo9t/C6iLADDIY33dpnHdtTJN3ib0u2AuItL58=
+			JSSnpj5HgtHcz40bqCE/wmEKh40NboyzEIhtCqaNoeU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

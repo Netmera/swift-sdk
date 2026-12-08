@@ -3,12 +3,7 @@
 <plist version="1.0">
   <dict>
     <key>NSPrivacyTracking</key>
-    <true />
-    <key>NSPrivacyTrackingDomains</key>
-    <array>
-      <string>https://sdkapi.netmera.com</string>
-      <string>https://test.sdpaas.com</string>
-    </array>
+    <false />
     <key>NSPrivacyCollectedDataTypes</key>
     <array>
       <dict>
@@ -17,7 +12,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -31,7 +26,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -40,23 +35,11 @@
       </dict>
       <dict>
         <key>NSPrivacyCollectedDataType</key>
-        <string>NSPrivacyCollectedDataTypeAdvertisingData</string>
-        <key>NSPrivacyCollectedDataTypeLinked</key>
-        <true />
-        <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
-        <key>NSPrivacyCollectedDataTypePurposes</key>
-        <array>
-          <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
-        </array>
-      </dict>
-      <dict>
-        <key>NSPrivacyCollectedDataType</key>
         <string>NSPrivacyCollectedDataTypeEnvironmentScanning</string>
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -68,7 +51,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -80,7 +63,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -92,7 +75,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -104,7 +87,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -116,7 +99,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -128,7 +111,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -141,7 +124,7 @@
         <key>NSPrivacyCollectedDataTypeLinked</key>
         <true />
         <key>NSPrivacyCollectedDataTypeTracking</key>
-        <true />
+        <false />
         <key>NSPrivacyCollectedDataTypePurposes</key>
         <array>
           <string>NSPrivacyCollectedDataTypePurposeAnalytics</string>
@@ -155,7 +138,16 @@
         <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
         <key>NSPrivacyAccessedAPITypeReasons</key>
         <array>
+          <string>CA92.1</string>
           <string>1C8F.1</string>
+        </array>
+      </dict>
+      <dict>
+        <key>NSPrivacyAccessedAPIType</key>
+        <string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+        <key>NSPrivacyAccessedAPITypeReasons</key>
+        <array>
+          <string>C617.1</string>
         </array>
       </dict>
     </array>
