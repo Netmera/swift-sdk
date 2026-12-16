@@ -4,24 +4,49 @@ Welcome to the Netmera iOS SDK Quick Start Guide. This guide provides a step-by-
 
 ## Requirements
 
--   Xcode 13 or later
--   iOS 11.0 or later
+-   Xcode 14 or later
+-   iOS 12.0 or later
 
 ## Installation
 
-1.  Add Netmera to your Podfile
-````ruby
-pod "NetmeraAnalytic" // to use Netmera analytic features
-#pod "NetmeraAnalyticAutotracking" // to use auto tracking features
-#pod "NetmeraNotification" // to use Netmera push notification features
-#pod "NetmeraAdvertisingId" // to use Netmera advertising identifier features
-#pod "NetmeraLocation" // to use Netmera location features
-#pod "NetmeraGeofence" // to use Netmera geofence features
-#pod "NetmeraNotificationInbox" // to use Netmera push inbox features
-#pod "NetmeraLiveActivity" // to use Live Activity features
-````
+> **CocoaPods is no longer supported.** Starting with version 4.32.0, the Netmera iOS SDK is distributed only through Swift Package Manager. Versions up to 4.31.0 remain available on CocoaPods, but no new versions will be published there. If you currently use CocoaPods, remove the Netmera pods from your Podfile, run `pod install`, and then follow the steps below.
 
-2.  Run `pod install` command in your terminal.
+The Netmera iOS SDK is distributed via [Swift Package Manager](https://www.swift.org/documentation/package-manager/).
+
+1.  In Xcode, go to **File > Add Package Dependencies...**
+2.  Enter the repository URL: `https://github.com/Netmera/swift-sdk.git`
+3.  Choose a dependency rule (e.g. **Up to Next Major Version** from `4.32.0`) and click **Add Package**.
+4.  Add the products you need to your app target:
+
+| Product | Purpose |
+| --- | --- |
+| `NetmeraAnalytic` | Netmera analytic features (required) |
+| `NetmeraAnalyticAutotracking` | Auto tracking features |
+| `NetmeraNotification` | Push notification features |
+| `NetmeraAdvertisingId` | Advertising identifier features |
+| `NetmeraLocation` | Location features |
+| `NetmeraGeofence` | Geofence features |
+| `NetmeraNotificationInbox` | Push inbox features |
+| `NetmeraLiveActivity` | Live Activity features |
+| `NetmeraNotificationServiceExtension` | Notification Service Extension target |
+| `NetmeraNotificationContentExtension` | Notification Content Extension target |
+
+If you manage dependencies with a `Package.swift` file, add:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/Netmera/swift-sdk.git", from: "4.32.0")
+],
+targets: [
+    .target(
+        name: "YourApp",
+        dependencies: [
+            .product(name: "NetmeraAnalytic", package: "swift-sdk"),
+            // .product(name: "NetmeraNotification", package: "swift-sdk"),
+        ]
+    )
+]
+```
 
 ## Initialization
 
@@ -118,11 +143,7 @@ SDK_API_KEY : You can get that api key from Developers -> API -> Sdk Api Key fro
 
 ## Push Notifications
 
-In your pod file, you should add `NetmeraNotification` and install to your app target like this;
-
-````ruby
-pod "NetmeraNotification"
-````
+Add the `NetmeraNotification` package product to your app target.
 
 Request push notification authorization from user by calling the following method in an appropriate place:
 
@@ -187,13 +208,9 @@ Netmera.setEnabledInAppMessagePresentation(false) // to disable showing banner p
 
 To enable media attachments (images, videos, etc.) in push notifications, integrate the Netmera Notification Service Extension.
 
-### 1. Add the Pod
+### 1. Add the Package Product
 
-Add the following line to your Podfile for your extension target:
-
-```ruby
-pod "NetmeraNotificationServiceExtension"
-```
+Add the `NetmeraNotificationServiceExtension` package product to your extension target (in the target's **General > Frameworks and Libraries** section).
 
 ### 2. Create the Extension
 
@@ -250,13 +267,9 @@ The SDK will automatically display the custom icon when the push payload contain
 
 To enable custom notification UI with carousel and slider support, integrate the Netmera Notification Content Extension.
 
-### 1. Add the Pod
+### 1. Add the Package Product
 
-Add the following line to your Podfile for your extension target:
-
-```ruby
-pod "NetmeraNotificationContentExtension"
-```
+Add the `NetmeraNotificationContentExtension` package product to your extension target (in the target's **General > Frameworks and Libraries** section).
 
 ### 2. Create the Extension
 
@@ -395,12 +408,7 @@ Netmera.setAdditionalRequestHeaders([
 
 ## Geofence & Location
 
-In your pod file, you should add `NetmeraLocation` and `NetmeraGeofence`  then install to your app target like this;
-
-````ruby
-pod "NetmeraLocation"
-pod "NetmeraGeofence"
-````
+Add the `NetmeraLocation` and `NetmeraGeofence` package products to your app target.
 
 By default, Netmera SDK does not gather any location information from device. If you want to use Netmera features requiring location information such as geofence messages and filtering target users by location, you must enable location tracking for your application.
 
@@ -510,11 +518,7 @@ Netmera will automatically generate the source files for your custom user class,
 
 ## Tracking Transparency
 
-In your pod file, you should add `NetmeraAdId` and install to your app target like this;
-
-````ruby
-pod "NetmeraAdId"
-````
+Add the `NetmeraAdvertisingId` package product to your app target.
 
 Request user authorization to access app-related data for tracking the user or the device.
 
@@ -573,10 +577,7 @@ You should check the given URL's whether you want to take an action in  the `sho
 
 ## Inbox
 
-In your pod file, you should add `NetmeraNotificationInbox` and install to your app target like this;
-````ruby
-pod "NetmeraNotificationInbox"
-````
+Add the `NetmeraNotificationInbox` package product to your app target.
 
 If your application needs information about the push notifications that are previously sent to device by Netmera, you can use  `NetmeraInbox`  class to fetch that information from Netmera.
 
@@ -757,11 +758,7 @@ Netmera SDK provides built-in support for iOS Live Activities, allowing you to t
 
 ### 1. Installation
 
-Add the following to your Podfile to include Live Activity support:
-
-```ruby
-pod "NetmeraLiveActivity"
-```
+Add the `NetmeraLiveActivity` package product to your app target to include Live Activity support.
 
 ### 2. Import
 
